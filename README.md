@@ -1,6 +1,6 @@
 # Dave Sides
 
-Longtime data & software engineer building local-first tools, games, and personal publishing apps with AI. Parent, grandparent, cat owner, traveler, and student of Zen. Based in Philadelphia.
+Longtime data & software engineer building local-first tools, games, and personal publishing apps with AI. Husband, parent, grandparent, cat owner, traveler, and student of Zen. Based in Philadelphia.
 
 ## Released Projects
 
